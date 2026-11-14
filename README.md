@@ -304,7 +304,7 @@ A focused ML systems audit was performed on the inference and deployment layers.
 | Contributor | Role |
 | ----------- | ---- |
 | **Apoorv Raj** ([@apoorvrajdev](https://github.com/apoorvrajdev)) | Co-developer — model training, inference pipeline, deployment |
-| **Tejaswi Raj** | Co-developer — data preparation, notebook authoring, evaluation |
+| **Tejaswi Raj** ([@tejaswirajgit](https://github.com/tejaswirajgit)) | Co-developer — data preparation, notebook authoring, evaluation |
 
 Pull requests and issues are welcome. If you build on this work, a citation or a link back is appreciated.
 
